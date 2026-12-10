@@ -10,10 +10,10 @@ print('''Suas opções:
 
 jogador = int(input('Qual é a sua jogada? '))
 
-print('-=' * 20)
+print('=' * 20)
 print('COMPUTADOR JOGOU {}'.format(itens[computador]))
 print('JOGADOR JOGOU {}'.format(itens[jogador]))
-print('-=' * 20)
+print('=' * 20)
 
 if computador == 0:
     if jogador == 0:
@@ -38,3 +38,4 @@ elif computador == 2:
         print('COMPUTADOR VENCE')
     elif jogador == 2:
         print('EMPATE')
+        
