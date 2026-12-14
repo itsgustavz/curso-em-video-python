@@ -1,4 +1,4 @@
-n = s = cont = ninv = 0
+n = s = cont = 0
 
 while True:
     n = int(input('Digite um valor (999 p/ parar): '))
