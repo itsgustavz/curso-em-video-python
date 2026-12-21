@@ -1,7 +1,7 @@
 import random
 
 itens = ('Pedra', 'Papel', 'Tesoura')
-computador = random.randint(0, 2)
+computador = random.randint(0, 3)
 
 print('''Suas opções:
 [ 0 ] PEDRA
