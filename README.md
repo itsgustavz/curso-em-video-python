@@ -12,7 +12,6 @@ O repositório está organizado para acompanhar minha evolução durante os estu
 
 - **Aulas:** códigos e exemplos desenvolvidos durante o aprendizado.
 - **Exercícios:** atividades práticas para fixação dos conceitos.
-- **Projetos:** aplicações práticas para colocar em uso os conhecimentos adquiridos.
 
 ## 🛠️ Tecnologias e ferramentas
 
